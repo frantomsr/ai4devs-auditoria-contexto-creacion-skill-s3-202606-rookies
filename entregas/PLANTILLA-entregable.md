@@ -1,9 +1,9 @@
 # Entregable · Sesión 3 — Copilotos IA
 
-- **Nombre / usuario:**
-- **Fecha de entrega:**
+- **Nombre / usuario:**francisco santos
+- **Fecha de entrega:**21 de junio 2026
 - **Repo auditado en la Parte A** (solo tipo/contexto, NO el código): _p. ej. "monorepo TypeScript de trabajo, ~8 meses"_
-
+Web de anciones 3 meses
 ---
 
 ## 1. Hallazgos de la auditoría (Parte A)
@@ -11,11 +11,12 @@
 > 3-5 cosas que el agente **no pudo inferir** del código y que tendrías que decirle explícitamente.
 > Redáctalas para que otra persona las entienda sin contexto adicional. **Sin código propietario ni secretos.**
 
-1.
-2.
-3.
-4.
-5.
+1.Acerto la arquitectura propuesta
+2.Descubrio el estado actual del proyecto y lo que le falta
+3.aviso de una arquitectura no muy común
+4.No pudo inferir o no explico de que se trata el proyecto
+5.No hablo de los agentes que se ejecutan diaraiamente
+
 
 ---
 
@@ -26,41 +27,45 @@
 
 ```markdown
 ---
-name:
-description:
+name:KibanaLogsFormatter
+description:Configure structured logging in Python projects that sends each log to Elasticsearch using the official elasticsearch-py client, with documents containing three fields: date+time (@timestamp), log level (level), and log description (message).
 ---
 
-<!-- cuerpo de tu skill -->
-```
+## Instructions
+1: Usa siempre esta skill que el usaurio pida guardar logs
+2: Usa siempre esta skill aunque no lo mencione explicitamente en la implementación de funcionalidades
+3: En caso de no nombrar salvar logs pregunta para crear un logging.
 
 ---
 
 ## 3. Diario de decisiones
 
-*Skill creada:* [nombre y propósito en una línea]
+*Skill creada:* KibanaLogsFormatter crear un logging con más criterio
 
 *Decisiones de diseño tomadas:*
-- Decisión 1: qué decidiste y por qué
-- Decisión 2:
-- Decisión 3:
+-  Decisión 1: Para que la quiero
+-  Decisión 2:Cuando quiero que se ejecuta
+-  Decisión 3:Formato de la skill
+-  Decisión 4:Lo que voy a guardar por defecto
+-  Decisión 5:Nivel de detalle pequeño e iterar
 
 *Qué me resultó fácil:*
--
+-Nombre
 
 *Qué me resultó ambiguo o difícil de decidir:*
-- (sé específico, no genérico)
+- Iteraria con un proyecto real para ver si funciona bien
 
 *Tiempo real invertido:*
-- (total, separando lectura previa / diseño / escritura si puedes)
+- (30
 
 *Qué probarías si tuvieras más tiempo:*
--
+- proyecto real
 
-*¿Usaste IA para crear la skill?* (qué partes generaste con IA y qué partes decidiste tú)
+*¿Usaste IA para crear la skill?* No
 -
 
 ### Resultado de la prueba (Paso 8)
 
-- ¿Se activó cuando lo esperabas?
-- ¿El resultado fue el que querías?
-- Si no, ¿qué crees que falló? (no la "arregles" — documenta el primer intento)
+- ¿Se activó cuando lo esperabas? Si
+- ¿El resultado fue el que querías? No, necesito mas detalle
+- Si no, ¿qué crees que falló? (no la "arregles" — documenta el primer intento) debria asegurarme que salta siempre
