@@ -11,11 +11,9 @@ Web de anciones 3 meses
 > 3-5 cosas que el agente **no pudo inferir** del código y que tendrías que decirle explícitamente.
 > Redáctalas para que otra persona las entienda sin contexto adicional. **Sin código propietario ni secretos.**
 
-1.Acerto la arquitectura propuesta
-2.Descubrio el estado actual del proyecto y lo que le falta
-3.aviso de una arquitectura no muy común
-4.No pudo inferir o no explico de que se trata el proyecto
-5.No hablo de los agentes que se ejecutan diaraiamente
+1.No pudo inferir o no explico de que se trata el proyecto, el proyecto es una web que recomienda canciones segun tus preferencias
+2.No hablo de los agentes que se ejecutan diariamente, hay una agente que busca canciones diariamente y las muestra al usuario
+3.No supo identificar el branding y pidio cambios de estilo, el branding esta en la carpeta brand , todos los cambios de estilo que pidas busca primero ahi para tomar referencia.
 
 
 ---
@@ -27,12 +25,12 @@ Web de anciones 3 meses
 
 ```markdown
 ---
-name:KibanaLogsFormatter
+name: KibanaLogsFormatter
 description:Configure structured logging in Python projects that sends each log to Elasticsearch using the official elasticsearch-py client, with documents containing three fields: date+time (@timestamp), log level (level), and log description (message).
 ---
 
 ## Instructions
-1: Usa siempre esta skill que el usaurio pida guardar logs
+1: Usa siempre esta skill que el usuario pida guardar logs
 2: Usa siempre esta skill aunque no lo mencione explicitamente en la implementación de funcionalidades
 3: En caso de no nombrar salvar logs pregunta para crear un logging.
 
@@ -43,11 +41,11 @@ description:Configure structured logging in Python projects that sends each log 
 *Skill creada:* KibanaLogsFormatter crear un logging con más criterio
 
 *Decisiones de diseño tomadas:*
--  Decisión 1: Para que la quiero
--  Decisión 2:Cuando quiero que se ejecuta
--  Decisión 3:Formato de la skill
--  Decisión 4:Lo que voy a guardar por defecto
--  Decisión 5:Nivel de detalle pequeño e iterar
+-  Decisión 1: Quiero que todos los logs se formen de la misma manera usando las buenas practicas de python y logger
+-  Decisión 2: Quiero que se ejecute siempre que vayamos a meter trazas en codigo
+-  Decisión 3: Formato  three fields: date+time (@timestamp), log level (level), and log description (message).
+-  Decisión 4: Guardar los logs en elastic
+-  Decisión 5: Empezamos por los campos minimos y veremos como funciona para ir iterando 
 
 *Qué me resultó fácil:*
 -Nombre
@@ -56,7 +54,7 @@ description:Configure structured logging in Python projects that sends each log 
 - Iteraria con un proyecto real para ver si funciona bien
 
 *Tiempo real invertido:*
-- (30
+- "30 minutos"
 
 *Qué probarías si tuvieras más tiempo:*
 - proyecto real
